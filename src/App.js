@@ -13,31 +13,33 @@ import Missing from './Missing';
 
 function App() {
   const [posts, setPosts] = useState([
-    {
-      id: 1,
-      title: 'My First Post',
-      datetime: 'July 01, 2021 11:17:36 AM',
-      body: 'Lorem ipsum dolor sit ame...'
-    },
-    {
-      id: 2,
-      title: 'My 2nd Post',
-      datetime: 'July 01, 2021 11:17:36 AM',
-      body: 'Lorem ipsum dolor sit ame...'
-    },
-    {
-      id: 3,
-      title: 'My 3rd Post',
-      datetime: 'July 01, 2021 11:17:36 AM',
-      body: 'Lorem ipsum dolor sit ame...'
-    },
-    {
-      id: 4,
-      title: 'My Fourth Post',
-      datetime: 'July 01, 2021 11:17:36 AM',
-      body: 'Lorem ipsum dolor sit ame...'
-    },
-  ]);
+  {
+    id: 1,
+    title: 'Exploring the Streets of Paris',
+    datetime: 'July 28, 2025 09:30:00 AM',
+    body: 'Wandering through Montmartre, sipping coffee at a quaint café, and watching the city wake up – Paris truly is magical.'
+  },
+  {
+    id: 2,
+    title: 'A Rainy Day in Kurseong',
+    datetime: 'July 27, 2025 04:15:00 PM',
+    body: 'The mist rolled in as we walked hand in hand past tea gardens. The sound of raindrops and the distant whistle of the toy train – unforgettable.'
+  },
+  {
+    id: 3,
+    title: 'Sunsets in Santorini',
+    datetime: 'July 25, 2025 07:45:00 PM',
+    body: 'The golden hues melting into the Aegean Sea made me fall in love with travel all over again. Pure bliss!'
+  },
+  {
+    id: 4,
+    title: 'Lost in the Alleys of Varanasi',
+    datetime: 'July 23, 2025 10:05:00 AM',
+    body: 'Ancient temples, the smell of incense, and sacred chants echoing through the ghats – Varanasi stirred my soul.'
+  },
+]);
+
+  
 
   const [search, setSearch] = useState('');
   const [searchResults, setSearchResults] = useState([]);
